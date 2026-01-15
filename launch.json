@@ -1,0 +1,53 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Zephyr: Debug Blinky (SiWx917 J-Link)",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "jlink",
+            "interface": "swd",
+            "device": "SiWG917M111M",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/apps/blinky/build/siwx917/zephyr/zephyr.elf",
+            "gdbPath": "/Users/christopherhofmeister/zephyr-sdk-0.17.4/arm-zephyr-eabi/bin/arm-zephyr-eabi-gdb",
+            "serverpath": "/Applications/SEGGER/JLink/JLinkGDBServerCLExe",
+            "serverArgs": [
+                "-if",
+                "SWD",
+                "-speed",
+                "4000",
+                "-device",
+                "SiWG917M111M",
+                "-singlerun"
+            ],
+            "runToEntryPoint": "main",
+            "showDevDebugOutput": "none",
+            "preLaunchTask": "Zephyr: Flash (Blinky) [SiWx917]"
+        },
+        {
+            "name": "Zephyr: Debug Blinky (FRDM-RW612)",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "jlink",
+            "interface": "swd",
+            "device": "RW612",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/apps/blinky/build/rw612/zephyr/zephyr.elf",
+            "gdbPath": "/Users/christopherhofmeister/zephyr-sdk-0.17.4/arm-zephyr-eabi/bin/arm-zephyr-eabi-gdb",
+            "serverpath": "/Applications/SEGGER/JLink/JLinkGDBServerCLExe",
+            "serverArgs": [
+                "-if",
+                "SWD",
+                "-speed",
+                "4000",
+                "-device",
+                "RW612",
+                "-singlerun"
+            ],
+            "runToEntryPoint": "main",
+            "showDevDebugOutput": "none",
+            "preLaunchTask": "Zephyr: Flash (Blinky) [RW612]"
+        }
+    ]
+}

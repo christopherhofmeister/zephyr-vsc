@@ -1,0 +1,102 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Zephyr: Build (Blinky) [SiWx917]",
+            "type": "shell",
+            "command": "west",
+            "args": [
+                "build",
+                "-b",
+                "siwx917_dk2605a",
+                "-d",
+                "apps/blinky/build/siwx917",
+                "apps/blinky"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always"
+            }
+        },
+        {
+            "label": "Zephyr: Flash (Blinky) [SiWx917]",
+            "type": "shell",
+            "command": "west",
+            "args": [
+                "flash",
+                "-d",
+                "apps/blinky/build/siwx917",
+                "--runner",
+                "silabs_commander"
+            ],
+            "dependsOn": "Zephyr: Build (Blinky) [SiWx917]",
+            "presentation": {
+                "reveal": "always"
+            }
+        },
+        {
+            "label": "Zephyr: Clean (Blinky) [SiWx917]",
+            "type": "shell",
+            "command": "rm",
+            "args": [
+                "-rf",
+                "apps/blinky/build/siwx917"
+            ],
+            "presentation": {
+                "reveal": "always"
+            }
+        },
+        {
+            "label": "Zephyr: Build (Blinky) [RW612]",
+            "type": "shell",
+            "command": "west",
+            "args": [
+                "build",
+                "-b",
+                "frdm_rw612",
+                "-d",
+                "apps/blinky/build/rw612",
+                "apps/blinky"
+            ],
+            "group": "build",
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always"
+            }
+        },
+        {
+            "label": "Zephyr: Flash (Blinky) [RW612]",
+            "type": "shell",
+            "command": "west",
+            "args": [
+                "flash",
+                "-d",
+                "apps/blinky/build/rw612"
+            ],
+            "dependsOn": "Zephyr: Build (Blinky) [RW612]",
+            "presentation": {
+                "reveal": "always"
+            }
+        },
+        {
+            "label": "Zephyr: Clean (Blinky) [RW612]",
+            "type": "shell",
+            "command": "rm",
+            "args": [
+                "-rf",
+                "apps/blinky/build/rw612"
+            ],
+            "presentation": {
+                "reveal": "always"
+            }
+        }
+    ]
+}

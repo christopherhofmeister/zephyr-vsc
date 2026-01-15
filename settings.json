@@ -1,0 +1,10 @@
+{
+    "cmake.configureOnOpen": false,
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/apps/blinky/build/siwx917/compile_commands.json",
+    "files.associations": {
+        "*.dts": "devicetree",
+        "*.dtsi": "devicetree",
+        "*.overlay": "devicetree"
+    },
+    "devicetree.zephyr": "${workspaceFolder}/zephyr"
+}
